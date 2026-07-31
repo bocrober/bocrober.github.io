@@ -1,0 +1,86 @@
+[
+  {
+    "routine_id": "RT-0001",
+    "route": "/rutinas/RT-0001",
+    "target": "http://localhost:4173/rutinas/RT-0001",
+    "asset": "/qrs/RT-0001.svg",
+    "status": "PROVISIONAL_REEMPLAZABLE"
+  },
+  {
+    "routine_id": "RT-0002",
+    "route": "/rutinas/RT-0002",
+    "target": "http://localhost:4173/rutinas/RT-0002",
+    "asset": "/qrs/RT-0002.svg",
+    "status": "PROVISIONAL_REEMPLAZABLE"
+  },
+  {
+    "routine_id": "RT-0003",
+    "route": "/rutinas/RT-0003",
+    "target": "http://localhost:4173/rutinas/RT-0003",
+    "asset": "/qrs/RT-0003.svg",
+    "status": "PROVISIONAL_REEMPLAZABLE"
+  },
+  {
+    "routine_id": "RT-0004",
+    "route": "/rutinas/RT-0004",
+    "target": "http://localhost:4173/rutinas/RT-0004",
+    "asset": "/qrs/RT-0004.svg",
+    "status": "PROVISIONAL_REEMPLAZABLE"
+  },
+  {
+    "routine_id": "RT-0005",
+    "route": "/rutinas/RT-0005",
+    "target": "http://localhost:4173/rutinas/RT-0005",
+    "asset": "/qrs/RT-0005.svg",
+    "status": "PROVISIONAL_REEMPLAZABLE"
+  },
+  {
+    "routine_id": "RT-0006",
+    "route": "/rutinas/RT-0006",
+    "target": "http://localhost:4173/rutinas/RT-0006",
+    "asset": "/qrs/RT-0006.svg",
+    "status": "PROVISIONAL_REEMPLAZABLE"
+  },
+  {
+    "routine_id": "RT-0007",
+    "route": "/rutinas/RT-0007",
+    "target": "http://localhost:4173/rutinas/RT-0007",
+    "asset": "/qrs/RT-0007.svg",
+    "status": "PROVISIONAL_REEMPLAZABLE"
+  },
+  {
+    "routine_id": "RT-0008",
+    "route": "/rutinas/RT-0008",
+    "target": "http://localhost:4173/rutinas/RT-0008",
+    "asset": "/qrs/RT-0008.svg",
+    "status": "PROVISIONAL_REEMPLAZABLE"
+  },
+  {
+    "routine_id": "RT-0009",
+    "route": "/rutinas/RT-0009",
+    "target": "http://localhost:4173/rutinas/RT-0009",
+    "asset": "/qrs/RT-0009.svg",
+    "status": "PROVISIONAL_REEMPLAZABLE"
+  },
+  {
+    "routine_id": "RT-0010",
+    "route": "/rutinas/RT-0010",
+    "target": "http://localhost:4173/rutinas/RT-0010",
+    "asset": "/qrs/RT-0010.svg",
+    "status": "PROVISIONAL_REEMPLAZABLE"
+  },
+  {
+    "routine_id": "RT-0011",
+    "route": "/rutinas/RT-0011",
+    "target": "http://localhost:4173/rutinas/RT-0011",
+    "asset": "/qrs/RT-0011.svg",
+    "status": "PROVISIONAL_REEMPLAZABLE"
+  },
+  {
+    "routine_id": "RT-0012",
+    "route": "/rutinas/RT-0012",
+    "target": "http://localhost:4173/rutinas/RT-0012",
+    "asset": "/qrs/RT-0012.svg",
+    "status": "PROVISIONAL_REEMPLAZABLE"
+  }
+]

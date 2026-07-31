@@ -1,0 +1,145 @@
+{
+  "_framework-CXnKph_e.js": {
+    "file": "assets/framework-CXnKph_e.js",
+    "name": "framework",
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js"
+    ]
+  },
+  "_rolldown-runtime-S-ySWqyJ.js": {
+    "file": "assets/rolldown-runtime-S-ySWqyJ.js",
+    "name": "rolldown-runtime"
+  },
+  "app/components/AppHeader.tsx": {
+    "file": "assets/AppHeader-D_bwjdSj.js",
+    "name": "AppHeader",
+    "src": "app/components/AppHeader.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_framework-CXnKph_e.js"
+    ]
+  },
+  "app/components/CharacterShowcase3D.tsx": {
+    "file": "assets/CharacterShowcase3D-BsvVvVxC.js",
+    "name": "CharacterShowcase3D",
+    "src": "app/components/CharacterShowcase3D.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-CXnKph_e.js"
+    ],
+    "dynamicImports": [
+      "node_modules/three/build/three.module.js",
+      "node_modules/three/examples/jsm/loaders/GLTFLoader.js",
+      "node_modules/three/examples/jsm/controls/OrbitControls.js"
+    ]
+  },
+  "app/components/LocalProgress.tsx": {
+    "file": "assets/LocalProgress-B4zCFBTp.js",
+    "name": "LocalProgress",
+    "src": "app/components/LocalProgress.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_framework-CXnKph_e.js"
+    ]
+  },
+  "app/components/MovementLibrary.tsx": {
+    "file": "assets/MovementLibrary-BX3Bv_SS.js",
+    "name": "MovementLibrary",
+    "src": "app/components/MovementLibrary.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_framework-CXnKph_e.js"
+    ]
+  },
+  "app/components/PwaRegister.tsx": {
+    "file": "assets/PwaRegister-CrWRdCZM.js",
+    "name": "PwaRegister",
+    "src": "app/components/PwaRegister.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_framework-CXnKph_e.js"
+    ]
+  },
+  "app/components/Reveal.tsx": {
+    "file": "assets/Reveal-BpLFnL-4.js",
+    "name": "Reveal",
+    "src": "app/components/Reveal.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_framework-CXnKph_e.js"
+    ]
+  },
+  "app/components/RoutineChooser.tsx": {
+    "file": "assets/RoutineChooser-BSop0cC-.js",
+    "name": "RoutineChooser",
+    "src": "app/components/RoutineChooser.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_framework-CXnKph_e.js"
+    ]
+  },
+  "node_modules/three/build/three.module.js": {
+    "file": "assets/three.module-xb3sRppy.js",
+    "name": "three.module",
+    "src": "node_modules/three/build/three.module.js",
+    "isDynamicEntry": true
+  },
+  "node_modules/three/examples/jsm/controls/OrbitControls.js": {
+    "file": "assets/OrbitControls-D2_TvCEs.js",
+    "name": "OrbitControls",
+    "src": "node_modules/three/examples/jsm/controls/OrbitControls.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "node_modules/three/build/three.module.js"
+    ]
+  },
+  "node_modules/three/examples/jsm/loaders/GLTFLoader.js": {
+    "file": "assets/GLTFLoader-8_jiJ6tW.js",
+    "name": "GLTFLoader",
+    "src": "node_modules/three/examples/jsm/loaders/GLTFLoader.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "node_modules/three/build/three.module.js"
+    ]
+  },
+  "node_modules/vinext/dist/shims/layout-segment-context.js": {
+    "file": "assets/layout-segment-context-CE_XpV-Q.js",
+    "name": "layout-segment-context",
+    "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-CXnKph_e.js"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "assets/index-0qIP5jjo.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-S-ySWqyJ.js",
+      "_framework-CXnKph_e.js"
+    ],
+    "dynamicImports": [
+      "node_modules/vinext/dist/shims/layout-segment-context.js",
+      "app/components/MovementLibrary.tsx",
+      "app/components/LocalProgress.tsx",
+      "virtual:vinext-app-browser-entry",
+      "app/components/Reveal.tsx",
+      "app/components/AppHeader.tsx",
+      "app/components/PwaRegister.tsx",
+      "app/components/RoutineChooser.tsx",
+      "app/components/CharacterShowcase3D.tsx"
+    ]
+  }
+}

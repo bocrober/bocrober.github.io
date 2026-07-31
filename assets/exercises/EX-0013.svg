@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Toca cuatro puntos</title>
+  <desc id="desc">Dos momentos del movimiento: inicio y luego toca y vuelve. Adaptación: Usa solo adelante y a los lados.</desc>
+  <style>
+    .label{font:800 14px system-ui,sans-serif;letter-spacing:1.4px;fill:#2F62E9}
+    .name{font:800 23px system-ui,sans-serif;fill:#17213B}
+    .micro{font:700 11px system-ui,sans-serif;letter-spacing:1px;fill:#2F62E9}
+  </style>
+  <rect width="640" height="360" rx="34" fill="#FFF8EC"/>
+  <circle cx="58" cy="56" r="22" fill="#BFE5D6"/>
+  <path d="M 48 56 l7 7 14-17" fill="none" stroke="#17213B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="94" y="50" class="label">EX-0013 · BAJO IMPACTO</text>
+  <text x="94" y="78" class="name">Toca cuatro puntos</text>
+  <rect x="28" y="104" width="265" height="206" rx="26" fill="#FFFFFF" stroke="#D9DFEE" stroke-width="3"/>
+  <rect x="347" y="104" width="265" height="206" rx="26" fill="#FFFFFF" stroke="#D9DFEE" stroke-width="3"/>
+  <text x="50" y="135" class="label">1 · INICIO</text>
+  <text x="369" y="135" class="label">2 · MOVIMIENTO</text>
+  
+  
+      <g>
+        <circle cx="160" cy="151" r="24" fill="#F5C84B" stroke="#17213B" stroke-width="8"/>
+        <path d="M 180 188 L 160 228" stroke="#17213B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 180 188 L 160 164" stroke="#17213B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 180 188 L 130 208" stroke="#17213B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 160 228 L 190 208" stroke="#17213B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 160 228 L 140 278" stroke="#17213B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="180" cy="188" r="20" fill="#BFE5D6" opacity=".94"/>
+        <circle cx="160" cy="164" r="7" fill="#F36B54"/>
+        <circle cx="130" cy="208" r="7" fill="#F36B54"/>
+      </g>
+  
+      <g>
+        <circle cx="475" cy="151" r="24" fill="#F5C84B" stroke="#17213B" stroke-width="8"/>
+        <path d="M 475 188 L 475 228" stroke="#17213B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 475 188 L 445 204" stroke="#17213B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 475 188 L 505 204" stroke="#17213B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 475 228 L 421 278" stroke="#17213B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 475 228 L 497 278" stroke="#17213B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="475" cy="188" r="20" fill="#F36B54" opacity=".94"/>
+        <circle cx="445" cy="204" r="7" fill="#F36B54"/>
+        <circle cx="505" cy="204" r="7" fill="#F36B54"/>
+      </g>
+  <path d="M 302 210 H 333" stroke="#F36B54" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 326 199 L 340 210 L 326 221" fill="none" stroke="#F36B54" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="28" y="322" width="584" height="24" rx="12" fill="#BFE5D6"/>
+  <text x="320" y="339" text-anchor="middle" class="micro">MÁS FÁCIL · USA SOLO ADELANTE Y A LOS LADOS.</text>
+</svg>
